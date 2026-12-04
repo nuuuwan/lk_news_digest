@@ -1,0 +1,99 @@
+Everybody saw the signs: Psychology of undetected employee fraud
+
+Why internal fraud remains undetected when trusted employees, familiar behavior and repeated control exceptions stop attracting attention?
+
+When a significant employee fraud is finally uncovered, the inevitable question is: “How did nobody notice?”
+
+One colleague noticed that the employee rarely took leave. Another observed an unusual adjustment. A supervisor saw repeated delays in reconciliations. The system recorded irregular access. An audit identified a control weakness. Yet each person held only one fragment of the picture. Because those fragments appeared ordinary in isolation, nobody recognised the pattern developing between them.
+
+The fraud was not necessarily invisible. It was fragmented, familiar and therefore overlooked.
+
+Financial institutions invest heavily in transaction monitoring systems, access controls, reconciliations, fraud detection rules and audits. These are essential. However, a suspicious transaction is often the final output of a much longer behavioral process.
+
+Before a material loss occurs, an employee may have tested a minor control, observed how exceptions are handled and learned which explanations supervisors readily accept.
+
+It may begin with a small deviation: bypassing a procedure, delaying a reconciliation, processing an adjustment without complete documentation or asking a colleague to provide an urgent approval. The employee may initially intend to correct the position before anyone notices. If the deviation is not questioned, the employee learns something important: the control exists on paper, but it may not operate effectively.
+
+Internal fraud can therefore develop incrementally. An employee does not always begin with the intention of committing a major fraud. In some cases, it begins with a small ethical compromise, followed by rationalisation, concealment and escalation.
+
+The organisation’s control environment is being tested long before the organisation realises it is being defrauded.
+
+Financial institutions cannot operate without trust. But trust becomes dangerous when it replaces independent verification.
+
+A long serving employee may attract less scrutiny than a new employee. A high performer may receive informal exemptions because management associates performance with integrity. A technically knowledgeable officer may become so essential that supervisors stop asking questions they fear they may not fully understand.
+
+The concern arises when behaviors combine with unexplained transactions, excessive access, control weaknesses and resistance to independent scrutiny. The correct question is not, “Does this employee look like a fraudster?” It is, “What pattern emerges when we connect behavior, transactions, access, exceptions and control performance?”
+
+Gradually, that employee acquires more than system access. The person acquires psychological access.
+
+“If something were wrong, Internal Audit would have identified it.”
+
+Familiarity creates comfort, but knowing a person is not the same as knowing what that person is doing. Long service, technical expertise and strong performance can support trust. They cannot independently confirm that every transaction is legitimate.
+
+Trust is a value. Verification is a control. One cannot replace the other.
+
+The employee may not initially see a fraudster in the mirror
+
+Behavioral psychology provides another uncomfortable insight: people can engage in misconduct while continuing to regard themselves as fundamentally honest.
+
+These rationalisations reduce the psychological conflict between the employee’s conduct and personal identity.
+
+After the first act, however, the employee faces a new decision: admit the misconduct and accept the consequences, or conceal it. At this point, loss aversion becomes powerful. The prospect of dismissal, prosecution, financial loss or reputational damage may cause the employee to take even greater risks to avoid certain exposure.
+
+Another transaction may be created to conceal the first. A report may be altered, funds moved, supporting documents manipulated or another employee drawn into the arrangement.
+
+The misconduct is no longer driven only by anticipated gain. It is driven by the fear of being discovered. This explains why frauds sometimes accelerate.
+
+From outside, the behavior appears irrational. From inside the employee’s psychological frame, every additional action appears to buy more time.
+
+If the employee circumvents a control and nothing happens, confidence grows. If a supervisor accepts the explanation, the employee learns how to frame the next one. If an audit sample misses the relevant transaction, the risk of detection appears lower.
+
+Over time, the employee may develop an illusion of control, believing the fraud can be managed because he or she understands approval thresholds, reconciliation cycles, audit routines and supervisors’ working habits. But institutions can develop the same overconfidence.
+
+Management may assume controls are strong because no significant fraud has previously been reported. Auditors may rely too heavily on earlier satisfactory reviews. Supervisors may conclude that a process is safe because it has operated for years without a detected loss.
+
+The absence of a reported fraud is not proof that controls are effective. It may mean only that the fraud remains undiscovered.
+
+The next major internal fraud may not be hidden in a place nobody can see. Its fragments may already be visible in recurring control exceptions, unexplained account movements, unusual access patterns, concentrated authority, resistance to leave and a sudden lifestyle change which colleagues noticed but hesitate to mention. None of these signs proves fraud independently. But when they are held by different departments and never brought together, the institution may fail to recognise the pattern until the financial loss becomes undeniable. The fraud may not be invisible
+
+Major internal fraud seldom survives because of one failed control. It survives through a collection of small exceptions:
+
+Each exception may have a plausible explanation. The danger arises when repeated exceptions become accepted practice. The first deviation attracts attention. The tenth becomes familiar. Eventually, it becomes “the way things are done”.
+
+This is the normalisation of deviance. The institution never formally decides to weaken its controls. Control effectiveness gradually deteriorates through routine accommodation.
+
+Behavioral signals may also appear outside the transaction. Colleagues may notice an employee suddenly displaying expensive watches, luxury clothing, frequent travel or a vehicle seemingly inconsistent with known income. Yet these observations often remain informal because raising them may feel intrusive or unfair.
+
+Lifestyle changes alone do not prove misconduct. They may be explained by savings, borrowing, inheritance, family income or other legitimate sources. Institutions must avoid encouraging gossip, surveillance or prejudgment.
+
+However, when unexplained spending appears alongside objective warning signs, such as unusual system access, repeated adjustments, delayed reconciliations, resistance to leave or excessive control over a process, it may justify a confidential, evidence-based review.
+
+The issue is not what an employee wears or drives, but whether visible changes form part of a broader behavioral and control pattern.
+
+sometimes everyone notices a change, but nobody knows how to convert that observation into responsible risk intelligence.
+
+A junior employee may hesitate to challenge an experienced officer. A colleague may fear damaging someone’s career based on suspicion. A manager may priorities uninterrupted operations. Others may assume that someone senior already knows.
+
+Several employees can privately suspect that something is wrong while interpreting everyone else’s silence as evidence that everything is normal.
+
+A whistleblowing hotline alone cannot resolve this. The real test of a speak up culture is not whether a reporting mechanism exists. It is what happens to the person who uses it.
+
+Does management investigate the concern, or scrutinise the messenger? Can a junior employee challenge a high performer without fear? Are concerns analysed with access data, reconciliation exceptions, transaction alerts and audit findings?
+
+Behavioral indicators must not become an employee profiling exercise. Working late, experiencing financial pressure, avoiding leave or responding defensively does not prove fraud.
+
+The concern arises when behaviors combine with unexplained transactions, excessive access, control weaknesses and resistance to independent scrutiny.
+
+The correct question is not, “Does this employee look like a fraudster?”
+
+It is, “What pattern emerges when we connect behavior, transactions, access, exceptions and control performance?”
+
+The next major internal fraud may not be hidden in a place nobody can see. Its fragments may already be visible in recurring control exceptions, unexplained account movements, unusual access patterns, concentrated authority, resistance to leave and a sudden lifestyle change which colleagues noticed but hesitate to mention.
+
+None of these signs proves fraud independently. But when they are held by different departments and never brought together, the institution may fail to recognise the pattern until the financial loss becomes undeniable.
+
+It may simply be divided into fragments that look ordinary, personal or unrelated.
+
+Sometimes everybody saw the signs. Nobody saw the whole picture.
+
+(The author is an operational risk professional at Hatton National Bank PLC, with over 20 years of experience in branch banking operations and more than seven years of hands‑on experience in operational risk management. He is currently attached to the Risk Management Department and specialises in third‑party risk management, new product development risk assessment, process risk analysis, and the application of operational risk tools. He holds a Master of Business Studies from the University of Kelaniya, is an Associate of the Institute of Bankers of Sri Lanka (AIB Sri Lanka), Investment Advisor Certificate from CSE and has completed diplomas in Bank Integrated Risk Management and Portfolio and Investment Management at the IBSL. The views expressed are those of the author and do not necessarily represent the views of any institution with which he is associated)

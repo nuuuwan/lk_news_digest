@@ -1,0 +1,31 @@
+Choreo Labs’ Choreo Cloud to govern agents and every system they touch
+
+Choreo Labs (formerly WSO2) yesterday launched Choreo Cloud, which gives enterprises one place to govern their AI and the digital systems it depends on.
+
+From a single management plane, teams can control AI and MCP traffic, give every agent its own identity and access rules and govern the APIs, integrations and identities those agents use. The result is a safe path to put AI agents into production without replacing what already works. Choreo Cloud is available now on AWS and in AWS Marketplace with management planes in the US and EU.
+
+Building an AI agent now takes days but governing what it can reach is where most enterprises stall. Only 13 percent of organisations believe they have the right AI agent governance in place, according to Gartner and just 37 percent of EMEA executives in IBM’s October 2026 study said their governance is designed to scale with agentic AI.
+
+Once an agent can reach core systems to issue a refund or update a customer record, risk teams need to know who it acts for, what it can touch and what it did. Stitching together tools from several vendors leaves governance gaps and committing to one provider’s stack means starting over when swapping stack components or entering new markets or regulated environments.
+
+“Governing AI shouldn’t mean ripping out what works or locking into one vendor’s stack,” said Choreo Labs Senior Vice President Product Derric Gilling.
+
+“With Choreo Cloud, teams start with one component, build on what they already run and get AI into production fast, without giving up control.”
+
+Start small and grow without starting over. A team can begin with something as simple as by seeing which models its applications call and what each team, agent or customer spends on LLMs. When it is ready to run agents in production, it can add agent lifecycle management, approvals and evaluations on the same platform, keeping its existing API gateways and identity providers.
+
+Put existing systems to work for agents. The APIs and integrations a business has built over years become tools agents can use through the Model Context Protocol (MCP). More than 600 connectors link agents to legacy systems and teams can build agents with the new Choreo Agent Builder, moving from no-code to code as needs grow.
+
+Know every agent and what it did. Each agent gets its own identity, access rules and audit trail, managed in the same identity layer as employees and customers. The same controls extend to external agents, i.e. those acting for an enterprise’s partners or customers that need access to their systems. Tracing, ongoing evaluations and a kill switch for hosted agents let teams step in the moment something goes wrong.
+
+Keep data and execution where it needs to be. Choreo Cloud runs as a managed service or in a hybrid model, where the data stays in the customer’s environment. The entire platform itself can also run self-managed on its open source components, so a change in regulation does not require a rebuild.
+
+Choreo Cloud is built on the same API management, integration and identity technology that already handles more than 60 trillion transactions and 2.5 billion identities for enterprises and governments worldwide.
+
+“Our clients have no shortage of agent pilots. What stalls them is connecting those agents to core systems and proving to risk and compliance teams that the agents are under control,” said LTM Global Practice Head Agentic Integration and Orchestration Vinay Hegde.
+
+“Choreo Cloud gives us one place to set identity, policy and audit for every agent we deliver, which shortens the path from pilot to production.”
+
+Choreo Cloud was available yesterday on AWS, with management planes in the US and EU and support for SaaS and hybrid deployments. Customers can also transact Choreo Cloud in AWS Marketplace. The technology behind it already serves more than 950 customers in over 90 countries, including more than 200 financial services and 200 government organisations.
+
+Choreo Labs will showcase Choreo Cloud at AWS re:Invent 2026 in Las Vegas (Booth #988), November 30 to December 4 and at apidays Paris, December 1 to 3 (Booth N° 2 in Hall Baobab).

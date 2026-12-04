@@ -1,0 +1,15 @@
+South Korea to introduce public AI service on December 15, minister says
+
+Reuters - South Korea will launch a government-led artificial intelligence service for the public on December ​15, Minister of Science and ICT Bae ‌Kyung-hoon said, as the country seeks to become an AI leader while protecting national data.
+
+The service will include a ​chatbot offering help on government services, including taxation ⁠and the issuance of government certificates, Bae ​told a cabinet meeting on Tuesday.
+
+Its technology will ​be almost 90% as good as paid services offered by some foreign AI companies, the minister said.
+
+It will detect the ​locations of users and offer relevant services, ​he said.
+
+President Lee Jae Myung said South Korea was developing ‌public ⁠AI to protect national security and prevent any leaks of national data, citing a breach involving Anthropic's Claude Mythos. "Our data should be managed by us, ​utilised by ​us," Lee ⁠said.
+
+Bae said a key benefit of the service would be that it ​was free, while offering a quality almost ​similar ⁠to the paid services from foreign firms.
+
+Lee responded that rather than being completely free, the service could ⁠offer ​users economic benefits, or a ​so-called "data dividend," in return for sharing records of how they ​use AI services.

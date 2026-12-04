@@ -1,0 +1,89 @@
+Energy security and uninterrupted electricity supply: Is it only a dream for Sri Lankans?
+
+Sri Lanka cannot continue to live with energy insecurity if the standard of living is to be improved. Fossil fuel dependence, El Niño-driven drought intensification that affects hydro power generation, and an aging grid are among the problems that need to be addressed without further delay. Our greatest assets for mitigating these challenges are our solar and wind power potential. Uninterrupted electricity is highly achievable through an accelerated solar and wind power generation program. Shifting to these renewables cuts foreign exchange outflows and stabilises monthly electricity bills for families
+
+At the height of the COVID-19 pandemic, I published an article under the caption, “Let the Sun Shine: Do not let a photon go to waste without benefit to mankind” in TimesOnLine on 17 May 2020. I was reviewing this article to see whether our predictions and suggestions were a reality now.
+
+I said “our” because the article was co-authored with Professor Ravi P. Silva, Director, Advanced Technology Institute, University of Surrey, at that time, who delivered a talk on “Clean, Green and Free: Solar Electricity for 2035” to the National Trust in Colombo.
+
+While I was reading through the article on my laptop, power went off, which I thought was a temporary power failure in our area and expected restoration within few minutes. But it was not. It took nearly seven hours, and it was a nationwide power failure.
+
+There were many discussions by politicians on TV shows and articles published by the experts on this sudden island-wide blackout.
+
+I am sure many knowledgeable Sri Lankans would agree that the country needs an uninterrupted electricity supply for us to develop and go forward. As experts say, the loss incurred by the nation during this seven-hour electricity failure was enormous. More about it later.
+
+Getting back to our article, Professor Ravi P. Silva pointed out that there are 173,000 (1.73 × 10¹⁴ watts) terawatts (TW-day) of energy received by the earth from the sun on a daily basis. The entire human race together, including the US (the largest energy user), only has 15 terawatts of energy on a daily basis. This means there is a ten thousand times oversupply of energy coming to the earth (solar power), which can be utilised to provide free electricity to all people in the world.
+
+Our research at that time indicated that the estimated installed electricity capacity in Sri Lanka in the year 2018 was 4,269 MW (4.3 GW). To supply this entire amount through solar, we need only 25 square kilometers of space, which is only 0.04% of our land area of 65,610 km². Now with the improvement in technology required area could be much less.
+
+Professor Ravi P. Silva was made a Commander of the Order of the British Empire (CBE) in the 2021 Queen’s New Year Honours’ list for “services to Science, to Education and to Research”
+
+The renewable energy is no longer just an environmental choice. It is driven by a powerful combination of dramatic cost reductions, aggressive international climate mandates, and a growing focus on national security.
+
+Converting global electricity generation to renewable energy would avoid catastrophic climate change and reshape the global economy as a result of reducing or eliminating greenhouse gas emissions, mainly carbon dioxide. The burning of fossil fuels for electricity generation releases dangerous pollutants like carbon dioxide, sulfur dioxide, nitrogen oxides, methane and fine particulate matter and pollutes air, leading to public health problems.
+
+Transitioning to clean energy immediately clears the air, drastically reducing rates of asthma, lung cancer, and cardiovascular diseases.
+
+Solar and onshore wind are now the cheapest sources of new electricity in most of the countries. For example, in Netherland 43% of the electricity generated through solar and wind. Unlike fossil fuels, renewables have no fuel costs—once built, the ongoing operational expenses are incredibly low and highly predictable. Fossil fuels are finite resources that require increasingly destructive and expensive extraction methods (like fracking or deep-sea drilling). Renewable resources are naturally replenished on human timescales and will never run out.
+
+Traditional coal and nuclear power plants require massive amounts of water for cooling. Solar photovoltaic (PV) panels and wind turbines require virtually no water to generate electricity, preserving critical freshwater resources during a worsening global water crisis.
+
+In 2025, global solar energy reached historic milestones in both electricity generation and total physical footprint as depicted in Figure 1.
+
+Solar plants and installations generated a record 2,653 terawatt-hours (TWh) of electricity worldwide in 2025, according to the International Energy Agency (IEA). This covered approximately 8.3% of global electricity demand and was driven by massive infrastructure expansion, particularly in China and India. According to high-resolution global satellite mapping studies tracking photovoltaic installations through 2025, the total footprint of global solar power plants reached 16,289 square kilometers (approximately 6,289 square miles). China accounts for more than half of this land use, covering roughly 8,358 square kilometers. Of the total surface area, approximately 4,000 square kilometers, or 1/4th, are rooftop installations.
+
+Still, the generation of 2,653 TWh is only 0.0044% of the potential, and 16,289 square kilometers, though vast, represents a remarkably small fraction—less than 0.01%—of Earth’s total ice-free land mass.
+
+Satellite analytics also show that global solar installations are predominantly deployed on rangelands (44%) and croplands (40.1%), with growing integration into agrivoltaics (combining farming with solar) and floating solar arrays. For context, the entire global solar footprint occupies significantly less space than the land area used worldwide for recreational activities like golf courses.
+
+Global Solar PV generation increased by 600 TWh in 2025 alone. The IEA noted that this is the largest single-year structural rise in electricity output from any generation technology in human history. It is also worth noting that coal power generation, which was 9,523 TWh, increased by only 1,335 TWh to 10,858 TWh. Renewables, on the other hand, went up to 10,807 TWh from 7,591 TWh.
+
+Renewables which were only 28% in 2020 of the global electricity generation, have reached 34% and almost equivalent to coal in the year 2025. Solar has reached 8% of the global electricity generation from 3% in 2020 as depicted Figure 2.
+
+Over the last 30 years, Sri Lanka has achieved one of the most remarkable electrification success stories in South Asia, transforming from a country where electricity was a luxury to achieving 100% household grid connectivity.
+
+In 1990, only 29% of households in Sri Lanka had access to electricity. The remaining vast majority relied on kerosene lamps for illumination and biomass (firewood) for daily needs. Due to aggressive national expansion, grid access skyrocketed to 91% in 2011 and reached 94% by 2012. By the late 2010s and tracking through into the 2020s, Sri Lanka reached 100% electricity access for its entire population across urban, rural, and estate sectors.
+
+Yet, per capita electricity consumption reported by Central Bank of Sri Lanaka, 738.6 kWh in 2025 far less than India (1,420 kWh), Thailand (3,140 kWh), and Malaysia (5,560 kWh). In the same year USA per capita electricity consumption is 13,000 kWh.
+
+The economists generally consider per capita electricity consumption as a strong indicator of a country’s economic development and prosperity. It is clear that we have a long journey ahead.
+
+Sri Lanka’s expressed objective centers on achieving 70% renewable electricity by 2030 and carbon neutrality by 2050, guided by the Sri Lanka Sustainable Energy Authority (SLSEA), the Ceylon Electricity Board (CEB), and the Public Utilities Commission of Sri Lanka (PUCSL).
+
+With the completion of most of the major and mini-hydroelectricity projects, Sri Lanka has to look beyond the sources that do not contribute to greenhouse gas emissions.
+
+No worry. Sri Lanka’s solar profile is exceptionally consistent, receiving average annual global horizontal irradiance (GHI) ranging from 1,247 to 2,106 kWh/m² per year. Our largest unexploited energy frontier is offshore wind potential of 92 GW. The Board of Investment (BOI) is trying to attract both local and foreign investors to exploit this potential (see BOI website).
+
+Thanks to Sri Lanka’s “Father of Hydro Electricity” renowned engineer D.J. Wimalasurendra who published a historic project report titled “Economics of Power Utilisation in Ceylon” to the Engineering Association in 1918 pointing out that the central hill waterfalls—specifically the Kehelgamu Oya and Maskeliya Oya—could be combined to generate 114.5 MW of electricity. He also established a minor hydro unit in Blackpool, between Nanu Oya and Nuwara Eliya, successfully. He faced many obstacles, but managed to implement his plans and stage 1 of old Laxapana Power Station was officially commissioned by Sir John Kotelawala, then Minister of Transport and Works, on October 30, 1950. Since then, hydroelectricity became the main source of our electricity generation. In 2025 hydroelectricity was 72% of the total renewable electricity.
+
+Due to planetary and climate imperatives, the use of coal and other fossil fuels for electricity generation is heavily discouraged globally. International climate treaties, domestic policies, and economic shifts drive this discouragement.
+
+It is encouraging that total renewable electricity generation has gradually increased to 60% in 2025, up from 37% in 2020. Coal- and oil-based electricity has decreased to 39% in 2025, down from 64% in 2020. Another significant improvement is in solar and wind, which have risen to 16% (GWh 2794) in 2025, compared with 5% (GWh 721) in 2020. Rooftop solar electricity generation alone in 2025 has reached 1,674 GWh in 2025, an increase of 93% year on year. The installed capacity was 2,090 MW covering approximately 16 to 20 square kilometers of collective rooftop surface area.
+
+As explained above, Sri Lanka has made substantial strides toward its target of 70% renewable electricity by 2030, with renewables currently generating roughly 60% to 69% of the nation’s total power. Driven by high seasonal hydropower yields and a rapid influx of private solar installations, the country even surpassed the 70% generation threshold for several months this year.
+
+While these baseline numbers are encouraging, maintaining a consistent, year-round 70% share requires reducing heavy seasonal reliance on traditional hydro. The Government and the Ceylon Electricity Board (CEB) are actively shifting focus toward expanding large-scale solar and wind infrastructure.
+
+However, expanding solar and wind faces obstacles. Certain institutional, infrastructural, and economic barriers act as bottlenecks, limiting their full potential. The primary forces holding back solar development include:
+
+There is a theoretical upper limit to how much solar energy a grid can handle. This may be one reason for frequent power failures in the country and the most critical energy challenge.
+
+To modernise and upgrade Sri Lanka’s outdated national electricity grid to successfully integrate massive solar expansions, the total required investment is estimated by energy experts to be between $4 billion and $5 billion. For a country like Sri Lanka, which is systematically recovering from a severe debt crisis, allocating $4 to 5 billion for sweeping, centralised grid infrastructure upgrades are a major financial risk. Heavy infrastructure investments rely on massive loans, which run counter to debt sustainability objectives.
+
+To overcome these structural transmission deficits and avoid severe power curtailment, some expert ideas were discussed in the aftermath of the 17 October power failure. Some of them are as follows:
+
+2.Decentralised, Small-Scale Ground-Mounted Solar Arrays - The country launched a nationwide 300 MW ground-mounted program focused on small, highly manageable 3 MW sub-projects scattered across different connection hubs (such as the Veyangoda grid interconnection). Spreading small projects across the country avoids overloading any single local distribution line.
+
+In oil-dependent regions, such as the Middle East, political and social resistance from powerful fossil fuel stakeholders acts as a barrier. Decades of economic dominance, infrastructure investment, and political influence have allowed the fossil fuel industry to create systemic advantages that slow down the transition to clean energy.
+
+While solar panels have become incredibly cheap, developing nations struggle to secure the international public and private capital needed to fund large-scale installations and grid upgrades. Large institutional investors, banks, and sovereign wealth funds have long-standing relationships with traditional energy giants, often resulting in lower borrowing costs for fossil fuel projects compared to newer renewable initiatives in developing regions.
+
+Sri Lanka cannot continue to live with energy insecurity if the standard of living is to be improved. Fossil fuel dependence, El Niño-driven drought intensification that affects hydro power generation, and an aging grid are among the problems that need to be addressed without further delay. Our greatest assets for mitigating these challenges are our solar and wind power potential.
+
+Uninterrupted electricity is highly achievable through an accelerated solar and wind power generation program. Shifting to these renewables cuts foreign exchange outflows and stabilises monthly electricity bills for families.
+
+The proposed India–Sri Lanka Electricity Grid Interconnection project (Cross-Border Regional Grid Integration) will link Sri Lanka to India’s massive regional energy market. This connection serves as a safety valve, allowing Sri Lanka to export excess daytime solar power and import power during emergency shortages. This will also ensure energy security.
+
+Plans to electrify train services with the Colombo Suburban Railway Project (CSRP) and the Electric Mobility Policy Framework to steer the country away from expensive imported fossil-fuel dependence and toward a decarbonised, electrified transport are commendable steps by the present Government.
+
+But an accelerated solar and wind power generation program together with grid integration with India is necessary to ensure an uninterrupted electricity supply and energy security.
