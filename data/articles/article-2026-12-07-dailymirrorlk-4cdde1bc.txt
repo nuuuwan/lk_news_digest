@@ -1,0 +1,29 @@
+CBSL checks find control gaps at banks used to route NDB fraud funds: IMF
+
+Central Bank’s spot examinations found weaknesses in internal controls, customer due diligence, transaction monitoring and suspicious transaction reporting at the banks
+
+The IMF calls for timely and independently validated remediation at NDB and the other affected banks
+
+The Central Bank is drafting stricter fraud-risk management requirements for banks with IMF support
+
+The Central Bank of Sri Lanka (CBSL) has found weaknesses in internal controls and anti-money laundering safeguards at the banks through which funds from the Rs.13.6 billion National Development Bank (NDB) fraud were routed, the International Monetary Fund (IMF) revealed.
+
+In its latest staff report, the IMF disclosed that the CBSL’s spot examinations of those banks “identified weaknesses in internal controls, fraud-risk management, customer due diligence, transaction monitoring, and suspicious-transaction reporting.” The report did not name the banks or state how many were examined.
+
+The findings go beyond the disclosures made so far, which centred on failures within NDB itself. The final forensic report, as presented to the Committee on Public Finance (COPF) in October, pointed to governance failures at NDB in the processing of Common Electronic Fund Transfer (CEFT) transactions, user activity on its core banking system and the handling of user credentials.
+
+Governor Dr. Nandalal Weerasinghe also told the committee that NDB’s internal auditors, Chief Financial Officer, Board Audit Committee and Board had all failed to detect the fraud. He further maintained that the fraud had no spillover effect on other banks, while the CBSL has stated since April that no other regulated institution suffered a loss.
+
+Public Security Minister Ananda Wijepala earlier traced the stolen money through 26,108 telegraphic transfers and 227 accounts spread across 13 financial institutions.
+
+The IMF urged the CBSL to “ensure timely and independently validated remediation at NDB and the other affected banks,” and to build the lessons from the incident into stronger sector-wide operational risk and anti-money laundering supervision.
+
+While describing the case as “an isolated fraud incident at a mid-sized bank,” the Fund noted that it had prompted broader supervisory enhancements. The CBSL has since tightened operational risk supervision of licensed banks, covering cyber-risk oversight and its anti-money laundering framework, and “is establishing more stringent requirements for fraud risk management with IMF support,” the report stated.
+
+In their policy memorandum to the IMF, the authorities stated that they had reviewed and enhanced risk-based anti-money laundering supervision of financial institutions with IMF technical assistance in July. They also pledged to promptly implement the recommendations of the Asia/Pacific Group on Money Laundering (APG), giving priority to money laundering investigations, asset recovery and the use of financial intelligence.
+
+The findings come at a sensitive time, as Sri Lanka awaits the outcome of its third APG mutual evaluation. The on-site assessment concluded in November, and the final report is expected to be adopted in July 2027. In concluding the review, the IMF Executive Board also highlighted the importance of a robust anti-money laundering framework.
+
+CBSL and LankaPay officials told COPF in October that a central fraud monitoring system would be in place by September 2027, with individual banks required to build supplementary controls of their own.
+
+Meanwhile, the CBSL’s restrictions on NDB’s dividends, discretionary payments and branch expansion, together with an additional capital buffer requirement, remain in place following the completion of the forensic audit in September, the IMF noted.

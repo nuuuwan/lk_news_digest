@@ -1,0 +1,13 @@
+Verité Research launches “Rupi”, AI-powered research agent on Sri Lanka’s Budgets
+
+Trilingual agent provides real-time answers, data, and graphs on national budgets from 2015 to 2027
+
+Verité Research has launched “Rupi”, an AI-powered, trilingual agent on Sri Lanka’s national budgets, that locates all the relevant financial documents and responds to user questions citing the precise wording or data and giving direct access to the pages in which the information is recorded.
+
+Hosted on PublicFinance.lk, Rupi allows members of parliament, journalists and the thinking public to query current and historical budget data through simple questions in English, Sinhala, or Tamil.
+
+Users can request specific year-on-year comparisons and receive customised graphs, comparative breakdowns, and data tables on demand. Drawing on Verité Research’s extensive archives and fiscal analysis, the AI-agent generates answers within minutes.
+
+Alongside Rupi, Verité Research has also launched Sri Lanka’s first AI-driven, real-time, trilingual budget query service for Members of Parliament. The service provides parliamentarians with rapid responses to queries during the 2027 budget debate. The AI-assisted responses to MPs are augmented by experienced economists at Verité Research.
+
+This is the first time in Sri Lanka that parliamentarians and the public have access to a real time information service that helps them engage with the budget.

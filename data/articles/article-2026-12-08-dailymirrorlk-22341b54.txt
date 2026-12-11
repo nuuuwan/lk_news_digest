@@ -1,0 +1,73 @@
+UK social media ban for under-16s to start on 26 May
+
+BBC - Children below the age of 16 in the UK will be barred from having social media accounts from Wednesday 26 May, the government has confirmed.
+
+But ministers have still not spelled out which platforms must comply with it. Instead they say tech companies must themselves identify whether they fall into scope by the end of April.
+
+The Department for Culture, Media and Sport (DCMS) says it expects YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Discord, Twitch, Pinterest and Threads to be included in the ban.
+
+The government estimates around 200 services in total could meet its criteria and become unavailable to children.
+
+Those criteria include whether platforms have more than one million monthly active users, have features such as infinite scroll, or the functionality to upload and share user-generated content.
+
+If the services remove these features, they will no longer be caught up in the ban.
+
+Gaming platforms, music and podcast streamers, news publishers and e-commerce sites are exempt, meaning services like Roblox, Spotify, BBC News and Vinted will not be included.
+
+Messaging apps such as WhatsApp and Signal are also not in scope.
+
+More details about a further tranche of rules, which is likely to include age gates for messaging on gaming platforms, and the introduction of overnight curfews on social media as a default for 16 and 17-year-olds, will be announced next year.
+
+Many adult social media users are likely to have to verify their ages with individual platforms as well, unless they have already done so.
+
+Tech companies will also have a legal duty to be vigilant of children attempting to get around the ban by using VPNs to disguise their location, the government said.
+
+Prime Minister Andy Burnham said that tech companies "should not be allowed to shape children's lives without taking enough responsibility for their safety".
+
+Plans for the ban were first announced in June, but key details about how it would work were left to be spelled out at a later date, which the government has now attempted to do.
+
+"Ultimately, the government needs to be clear about which harms it is trying to prevent," said Lauro Fava, an online safety lawyer from Pinsent Masons.
+
+"Any new restrictions must be proportionate and avoid unnecessarily limiting young people's digital literacy, privacy and freedom of expression."
+
+Dame Rachel de Souza, Children's Commissioner for England, said she welcomed the steps the government was taking, but wanted to see it go further.
+
+"I believe any platform, game or app with these risky features should only be allowed to access under 18s if and when they can show they have mitigated the risks," she said.
+
+Hannah Swirsky, head of policy at the Internet Watch Foundation (IWF), said while it was "clear" the government was "right to take bold and decisive action", stopping under-16s from social media was not enough to "stem the tide of abuse" it was seeing.
+
+"The government should also be looking at strengthening the enforcement of the Online Safety Act to...swiftly introduce additional measures such as on-device nudity blocking for children's devices," she added.
+
+The ban will be overseen by the UK's online regulator Ofcom.
+
+The penalties for non-compliance for companies providing social media services will be the same as those for the Online Safety Act - fines of up to £18m or 10% of global revenue and the ultimate power to block a site altogether in the UK.
+
+Parents and children will not be penalised or get a criminal record if someone aged under 16 remains on social media.
+
+Ofcom will receive £20m in additional funding next year to enforce the ban effectively.
+
+Dame Melanie Dawes, Ofcom's chief executive, said it would set out "clear, practical guidance" this week designed "to leave social media companies in no doubt as to what's expected of them in introducing highly effective age checks".
+
+"Our message to industry is clear: prepare now, meet the deadline, or face enforcement action from Ofcom," she said.
+
+Andy Burrows, chief executive of the Molly Rose Foundation, said he was concerned the watchdog may not be up to the job.
+
+The suicide prevention charity was set up in memory of 14-year-old Molly Russell, who took her own life in 2017 after viewing harmful content online.
+
+Burrows said: "There are major questions about whether the ban can be enforced effectively, with nothing to address a failing regulator, weak enforcement powers, and platforms that feel they can pay lip service to the rules".
+
+The BBC has approached Google, Meta, X, TikTok, Snap, Reddit, Discord, Pinterest and Twitch about their response to the latest details.
+
+TikTok said it was examining the measures and would comply with what the government and MPs decided.
+
+It will be up to the tech companies to implement "highly effective" age verification techniques.
+
+In October Ofcom set out what it believes to be the four strongest contenders for identifying children aged 16 and 17 . They included face age estimation, banking checks, traditional ID matched with an uploaded picture, and digital ID.
+
+In October the European Commission ordered a 12-month pause on draft national social media bans for under 16s.
+
+In Australia, Reddit and a rights group called the Digital Freedom Project have issued a High Court challenge to the government over its ban, which was the first in the world when it was introduced in December last year.
+
+Many tech companies have called for age verification to happen at device level, or at the point at which a smartphone is set up.
+
+Apple carried out age verification across UK users earlier this year with an operating system update. The government has previously said this would not absolve individual social platforms of having the responsibility as well.

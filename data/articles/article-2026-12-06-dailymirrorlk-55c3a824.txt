@@ -1,0 +1,23 @@
+Standard Chartered digital banking services hit by outages in India, Singapore, Japan: What we know so far
+
+Livemint - Standard Chartered Plc’s digital banking services were hit by outages over the weekend, affecting customers across Asia and Africa, Bloomberg News reported. A regulator said the lender suspended some services after implementing new cybersecurity measures.
+
+Outages related to Standard Chartered were the top reported issues on Downdetector in countries including Singapore and India. Data from tracking site Downdetector indicated that the outage in Singapore alone lasted more than 24 hours.
+
+According to the report, the bank’s websites in markets including Hong Kong, India, Pakistan, Singapore, Kenya and Botswana posted notices about maintenance to digital services, without explaining the cause or expected duration of the disruption.
+
+Standard Chartered said on X on Saturday, “We are currently performing maintenance on our Online Banking and SC Mobile app services.”
+
+“Mobile Banking via USSD (*722#), our Branches, ATMs and Cash Deposit Machines remain available. We are working to restore these services as soon as possible and appreciate your patience,” it added.
+
+In a Facebook post on Saturday, Standard Chartered Singapore said online and mobile banking services were temporarily unavailable and that it was working to restore them as soon as possible.
+
+In Botswana, the bank said it was extending branch opening hours because of an outage, without elaborating.
+
+The Monetary Authority of Singapore told Bloomberg News that it was informed by the bank on December 5 of a temporary suspension of internet and mobile banking services, and is following up closely on the “disruption and the root causes.”
+
+It said the suspension followed “a decision taken by the Standard Chartered Group to implement additional cybersecurity controls across a number of markets.”
+
+Leading banks across the world from Citigroup Inc. to JPMorgan Chase & Co. are grappling with having to introduce disruptive security patches in the face of new cyber risks posed by artificial intelligence.
+
+A spate of financial firms in Japan and South Korea have also been targeted by hacks.

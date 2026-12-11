@@ -1,0 +1,41 @@
+Who is using digital devices for what?
+
+What is surprising is that four times as many senior citizens over 70 (and 3.5 times in the case of those in their 60s) are messing around with smartphones instead of sitting at a table staring at a computer screen. Those who design services and apps for seniors will do well to optimise for the small screen rather than for a computer
+
+Most countries conduct decadal censuses. They are costly which is why they are conducted every ten years (now, more). They are needed to apportion parliamentary seats and to make other important decisions. But beyond counting people by going house to house, the Government asks additional questions from a subset of households. This is a big sample and is therefore capable of showing what is going on at district level (or perhaps even lower).
+
+It would be a waste if the Government and the people don’t make good use of the results of this expensive exercise. Here, I propose to examine some aspects of the computer and digital literacy findings which may potentially enhance ongoing digitisation efforts.
+
+I have been critical of the design of the question. In 2017, I said this of the findings of the sixth computer literacy survey:
+
+“Computer literacy for the country as a whole has increased from 26.6 to 27.5% from 2015 to 2016. But the most significant result is that it has declined from 39.9 to 38.5 in the urban sector. This suggests that computer literacy has reached its highest point and that it will show an island-wide decline in 2017 or whenever the next survey is done, if it is done in the same form.
+
+It is normal for indicators such as ownership and literacy to plateau. But they plateau after reaching 80 or 90%. Here, we are seeing a leveling off or decline well before 50% coverage has been achieved.
+
+That suggests only one explanation. The phenomenon has changed. The questions that are being asked are obsolete and no longer capable of capturing changes in the phenomenon.
+
+From our surveys and qualitative research in the region (last time we did a survey in Sri Lanka was in 2011), we know that smartphones are the device used by most people at the bottom of the pyramid to connect to the Internet. Data from Facebook, Google etc confirm that they get most traffic from mobile devices in our countries. The wording in the survey questions misses this transformation completely.”
+
+The 2012 Census only asked about computer literacy, defined as the “ability of an individual aged 5 years and over to independently power on a computer and perform a specific task using it.” An individual is considered computer literate if they can “execute at least one basic activity, such as playing a computer game, without external assistance.”
+
+From a policy perspective, not much can be made of this number, however representative the sample is. It must have made someone happy. As long ago as 2008, the then President said: “We have given our nation every opportunity to link with the technologically developed world. We have been able to raise computer literacy in the country to 25% without trumpeting about it, in a country that did not attach much importance to it.” But when there’s so little progress after all these years, even happiness is doubtful.
+
+The good thing is that a question on digital literacy has been added.
+
+The Final Report of the 2024 Census states: “An individual aged 5 years and over is considered to have digital literacy if they demonstrate the ability to perform any task using a computer (Laptop, Desktop, or Minicomputer) or a smartphone." The computer/digital literacy rates are defined as the total number of computer- and digitally-literate individuals expressed as a percentage of the total population aged five years and above.
+
+It is not very complicated in these days of pervasive use of Computer Assisted Personal Interviewing (CAPI) is the conduct of surveys to ask what those tasks are, using drop-down menus that ask what the device is used for. For example, if it is found that the most common tasks are education related, decision makers in those sectors can build on their success. If it is found that the most common use is to “time pass” as my Indian friends say, the aunties will be proved right. If it is found that these trivial uses are most common among the elders, they can be put on the back foot.
+
+But going beyond the fixation on computers is good. The digital-literacy question can hopefully be improved. And the nonsensical computer question can be ditched by the time the next census rolls around in the mid-2030s.
+
+Unsurprisingly, DLR is highest in the 15-39 age group. Their CLR is also not too bad, though it starts tapering down from age 30 (people born in 1994 and before). The e Sri Lanka initiative was up and running when the 30-34 cohort was in school. Apparently the Government actions to raise computer literacy were not very effective.
+
+The surprise is that the gap between those who can perform a task on a digital device (DLR) and those who can turn on a computer (CLR) widens significantly from age 40 and up. Steve Jobs who introduced the smartphone to the world appears to have made a bigger contribution than the Government in enabling digital activities.
+
+What is surprising is that four times as many senior citizens over 70 (and 3.5 times in the case of those in their sixties) are messing around with smartphones instead of sitting at a table staring at a computer screen. Those who design services and apps for seniors will do well to optimise for the small screen rather than for a computer.
+
+Poorly designed questions make us stretch to extract actionable insights for Government and businesses. It is worth keeping in mind what Steve Jobs predicted in 2010 on the relative positions of computers versus personal digits devices:
+
+The ongoing shift in technology away from the personal computer (PC) and toward mobile devices will continue, he said. But rather than disappear, the PC will become a niche product. The PC, the workhorse of computing for the past three decades, will be like the truck, when America was primarily an agrarian nation. “All cars were trucks because that’s what you needed on the farm,” he said. Now trucks are one in 25 to 30 vehicles sold, he said. “PCs are going to be like trucks. They will still be around.”
+
+Sixteen years later Jobs is looking good. But we in Sri Lanka are still hung up on trucks. And not on what people do with them and the more numerous other digital devices.

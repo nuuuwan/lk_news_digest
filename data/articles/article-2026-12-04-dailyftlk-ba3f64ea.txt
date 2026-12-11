@@ -1,0 +1,143 @@
+Rs. 500,000 payment rule: When cash can cost you more in tax
+
+Understanding Section 10(2A) of Sri Lanka’s Inland Revenue Act and Its Implications for Businesses, Property Investors and Individuals
+
+A person purchasing land, a business acquiring machinery, a company settling a supplier’s invoice or an individual purchasing a vehicle may not always consider the tax implications of the payment method used.
+
+However, under Sri Lanka’s Inland Revenue Act, No. 24 of 2017, as amended, a payment of Rs. 500,000 or more made through a method not recognised by the law can have significant income tax consequences. This is an important provision that deserves greater public attention, particularly following recent clarifications issued by the Inland Revenue Department (IRD). The relevant provision is Section 10(2A), introduced through the Inland Revenue (Amendment) Act, No. 04 of 2023. Its primary objective is to discourage large cash transactions and encourage payments through formal, traceable financial channels.
+
+The consequences are significant. An expenditure that would otherwise qualify as a tax deduction may be disallowed entirely. Similarly, the amount paid to acquire an asset may not be recognised as its cost for income tax purposes. In other words, a genuine business transaction or property purchase can result in an unexpected additional tax burden simply because the payment was made through an unapproved method.
+
+Section 10(2A) was introduced into the Inland Revenue Act through the Inland Revenue (Amendment) Act, No. 04 of 2023, certified on 8 May 2023. The provision applies where a person pays another person an aggregate amount of Rs. 500,000 or more:
+
+In respect of a series of single transactions relating to one event.
+
+Section 10(2A)(c) of the Inland Revenue Act provides specific definitions to clarify the scope of this restriction. A “single transaction” means the purchase or procurement of any goods or services on a single invoice, receipt or statement. Similarly, the term “bank account” means any account maintained with a bank or financial institution in Sri Lanka.
+
+These definitions are important because the Rs. 500,000 threshold is not determined merely by looking at individual cash payments in isolation. The nature of the transaction, the relevant invoice or receipt and the statutory aggregation rules must also be considered. Accordingly, taxpayers should ensure that qualifying payments are made through legally recognised payment channels and that the relevant banking evidence is properly maintained. Where such payments are made otherwise than through the payment methods recognised by the legislation, two important tax consequences arise.
+
+The payment cannot be claimed as a deduction when calculating the income of the person making the payment.
+
+The amount paid cannot be considered part of the cost of an asset for income tax purposes.
+
+This second restriction is particularly important because it can affect the tax treatment of acquired assets, including the calculation of capital allowances and balancing allowances, as well as the determination of gains arising from the realisation of capital assets or investment assets. The treatment of trading stock should also be considered in accordance with the applicable provisions of the Inland Revenue Act.
+
+An important feature of this provision is that the restriction applies to the entire relevant payment, not merely the amount exceeding Rs. 500,000. For example, if a business makes a qualifying payment of Rs. 800,000 through an unapproved method, the entire Rs. 800,000 may be disallowed rather than only the excess of Rs. 300,000.
+
+The original 2023 legislation recognised payments made through account-payee cheques, account-payee bank drafts, credit cards, debit cards and electronic payment systems through bank accounts.
+
+An important amendment was subsequently introduced through the Inland Revenue (Amendment) Act, No. 11 of 2026, certified on 3 June 2026.
+
+1. Account-payee cheque: Payment through a cheque made payable to the intended recipient and marked for account credit.
+
+2. Account-payee bank draft: A bank draft made payable to the recipient for credit to the recipient’s account.
+
+3. Credit card: Payment using an accepted credit card facility.
+
+4. Debit card: Payment using an accepted debit card facility.
+
+5. Electronic payment through a bank account: Payments through recognised electronic banking facilities, including online banking, mobile banking and interbank transfers.
+
+6. Direct cash deposit into the recipient’s bank account: Physical cash deposited directly into the bank account of the person entitled to receive the payment.
+
+The sixth method is particularly significant. Under the original 2023 provision, direct cash deposits into a supplier’s bank account were not expressly included among the approved methods. The 2026 amendment addressed this issue by recognising such deposits as an acceptable payment method. According to IRD Notice SEC/PN/IT/2026/02 dated 8 June 2026, this amendment applies retrospectively from 8 May 2023. Therefore, taxpayers who have made direct cash deposits into the recipient’s bank account should examine their previous transactions and retain the relevant banking evidence.
+
+One of the most significant practical implications concerns the acquisition of land, buildings and other investment assets. Consider the following example.
+
+Mr. A purchases a block of land for Rs. 9 million and pays the entire purchase price in physical cash directly to the seller on the same day. As the aggregate payment of Rs. 9 million is made in a single day, it is above the Rs. 500,000 threshold specified in Section 10(2A). After several years, he sells the land for Rs. 10 million.
+
+Under normal circumstances, the acquisition cost of Rs. 9 million would be relevant when calculating the gain arising from the disposal, subject to the applicable provisions of the Inland Revenue Act.
+
+However, if the original payment was made through an unapproved method falling within Section 10(2A), the Rs. 9 million acquisition cost may not be recognised for income tax purposes. Consequently, the taxable gain could be calculated without allowing that acquisition cost. This could result in a substantial difference in the tax liability.
+
+The important lesson is that maintaining a valid deed and purchase agreement alone may not be sufficient to establish the tax cost of an asset. The taxpayer must also satisfy the statutory payment requirements.
+
+A company purchases a commercial building for Rs. 25 million for business purposes and pays the entire purchase price in physical cash directly to the seller on the same day. As the aggregate payment of Rs. 25 million is made in a single day, it falls within the threshold specified in Section 10(2A), subject to the applicable statutory conditions.
+
+Although the acquisition is genuine and the property is used for business purposes, the company may not be permitted to recognise the Rs. 25 million as the tax cost of the asset. The implications may arise when determining the tax cost of the property and calculating gains upon a subsequent disposal.
+
+Therefore, property investors and companies acquiring immovable assets should pay particular attention to the payment arrangements.
+
+The restriction is equally important for businesses. Under the Inland Revenue Act, expenditure incurred in producing income may generally qualify for deduction, subject to the applicable conditions and restrictions. However, Section 10(2A) creates an additional statutory restriction based on the method of payment. Consider the following example.
+
+A manufacturing company purchases machinery costing Rs. 1 million for its business operations and pays the entire amount in physical cash to the supplier on the same day. As this payment exceeds the Rs. 500,000 threshold, it falls within Section 10(2A), subject to the statutory conditions. Consequently, the amount cannot be recognised as the tax cost of the machinery, and the company may lose the benefit of capital allowances that would otherwise have been available on the qualifying cost of the asset.
+
+A company purchases raw materials costing Rs. 750,000 and settles the entire amount in physical cash on the same day. Even if the expenditure is supported by a genuine invoice and the goods have been received, the company may not be entitled to claim the amount as a tax deduction if the payment method does not satisfy Section 10(2A).
+
+To illustrate the financial impact, assume that the company is subject to the standard corporate income tax rate of 30%. If the expenditure of Rs. 750,000 is disallowed, the company’s taxable income could increase by Rs. 750,000, resulting in an additional income tax liability of Rs. 225,000, assuming sufficient taxable income and no other adjustments affecting the calculation.
+
+This demonstrates that the tax consequences can be considerably greater than the amount saved by making a cash payment.
+
+Can the payment be divided into smaller amounts to avoid the restriction?
+
+A common question is whether a taxpayer can avoid the restriction by dividing a payment into several smaller transactions.
+
+For example, a business purchases goods worth Rs. 800,000 but makes four cash payments of Rs. 200,000 each.
+
+Would this avoid Section 10(2A)? The answer is no, where the payments fall within the statutory aggregation rules.
+
+Through a series of single transactions relating to one event.
+
+Therefore, dividing a single transaction into smaller payments does not automatically remove the statutory restriction.
+
+For instance, where the total payment for a single purchase is Rs. 800,000 and the amount is settled through several cash instalments, the payments must be considered together in determining the application of Section 10(2A).
+
+Taxpayers should not assume that dividing a payment or issuing multiple invoices will automatically remove the restriction. The application of Section 10(2A) depends on the nature of the transactions and the statutory aggregation rules, including whether the payments relate to a series of single transactions connected with one event.
+
+Does the rule mean that making a cash payment of Rs. 500,000 or more is illegal?
+
+This is an important misconception that needs to be clarified.
+
+Section 10(2A) does not generally prohibit a person from making a cash payment of Rs. 500,000 or more. Nor does the provision automatically invalidate the underlying commercial agreement or property transaction.
+
+The provision principally establishes tax consequences for the person making the payment.
+
+Where the statutory conditions are satisfied and an unapproved payment method is used, the relevant expenditure deduction or asset cost recognition is denied. Therefore, it is important to distinguish between the legality of a commercial transaction and its treatment for income tax purposes. A transaction may be commercially valid while the expenditure or acquisition cost is nevertheless disallowed for tax purposes. This distinction is particularly important for property buyers, business owners and ordinary individuals who may misunderstand the implications of the IRD’s recent announcements.
+
+Following the amendments introduced in 2026, the IRD has clarified that the restrictions do not apply to payments made to or by:
+
+Any other persons or payments specifically exempted by the Minister.
+
+Accordingly, taxpayers should examine the applicable statutory exclusions before determining whether a particular payment is subject to the restriction.
+
+In view of the statutory requirements, individuals and businesses should review their payment practices, particularly when making significant purchases or settling substantial business expenses.
+
+Ensure that payments of Rs. 500,000 or more are made through one of the six recognised payment methods.
+
+Review the payment arrangements for machinery, vehicles, equipment and other business assets.
+
+Ensure that the payment method is clearly identifiable from the accounting records.
+
+Maintain bank statements, cheque copies, transfer confirmations and deposit slips.
+
+Where physical cash is deposited, ensure that it is deposited directly into the bank account of the person entitled to receive the payment.
+
+Ensure that the payment evidence can be linked to the relevant sale and purchase agreement.
+
+Review the tax cost of properties acquired through earlier transactions, particularly where the payment method may not have complied with the original legislation.
+
+Do not assume that a receipt or invoice alone will satisfy the requirements of Section 10(2A).
+
+Obtain professional tax advice where the payment arrangements or historical transactions are unclear.
+
+The introduction of Section 10(2A) should also be considered in the context of Sri Lanka’s wider tax administration and revenue mobilisation objectives. A significant proportion of economic activity in many developing economies takes place through cash transactions. While cash remains an important payment instrument, large transactions conducted without an identifiable financial trail can create difficulties in verifying the underlying economic activity. By encouraging banking-channel payments, the Government seeks to improve financial transparency, strengthen tax compliance and reduce opportunities for under-reporting income and expenditure.
+
+The 2026 amendment recognising direct cash deposits into recipients’ bank accounts is also a positive practical development. It acknowledges that a transaction can involve physical cash while still generating an identifiable banking record.
+
+However, effective implementation requires clear public awareness and consistent guidance from the IRD. Small and medium-sized enterprises (SMEs), individual investors, property buyers and ordinary taxpayers should be given adequate information to understand the requirements. The objective should not simply be to penalise non-compliance but to encourage a financial environment in which taxpayers can understand their obligations and comply with them without unnecessary uncertainty.
+
+Conclusion: The payment method matters as much as the transaction itself
+
+The Rs. 500,000 restriction under Section 10(2A) is an important provision that can have far-reaching consequences for individuals, companies, businesses and property investors.
+
+A genuine expenditure may become non-deductible. The cost of an asset may not be recognised. Capital allowances may be lost, and the taxable gain arising from a future disposal may be substantially higher.
+
+These consequences demonstrate that taxpayers must consider not only what they purchase and how much they pay, but also how the payment is made.
+
+The 2026 amendment recognising direct cash deposits into the recipient’s bank account provides an additional practical payment option. Nevertheless, taxpayers must ensure that the relevant payment is properly evidenced and falls within the statutory requirements.
+
+As Sri Lanka continues to strengthen its tax administration and financial transparency framework, businesses and individuals must adapt their financial practices accordingly.
+
+The message to every taxpayer is simple: When making a payment of Rs. 500,000 or more, choose a legally recognised payment method and retain proper evidence. A payment decision made today could determine the tax liability you face tomorrow.
+
+(The author is a Chartered Accountant and Tax & Management Consultant. The views expressed in this article are based on the Inland Revenue Act, No. 24 of 2017, as amended by the Inland Revenue (Amendment) Act, No. 04 of 2023 and the Inland Revenue (Amendment) Act, No. 11 of 2026, and IRD Notice SEC/PN/IT/2026/02)

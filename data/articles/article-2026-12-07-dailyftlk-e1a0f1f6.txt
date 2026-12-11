@@ -1,0 +1,53 @@
+NSO targets 700 MW battery  storage in 2027 to curb solar wastage and ease thermal power reliance
+
+Interim generation plan proposes 1,392 MW of additional solar capacity and 1,080 MW of battery storage between 2027 and 2029
+
+Two BESS tenders covering 400 MW await Cabinet approval, another 200 MW rooftop solar procurement is planned by March 2027
+
+Says dry-season electricity tariff increase is not inevitable, citing anticipated easing of global fuel prices and a proposed 12-month tariff-setting approach
+
+The National System Operator (NSO) yesterday announced that it plans to bring around 700 MW of battery energy storage systems (BESS) into operation during 2027, as it accelerates efforts to accommodate the rapid expansion of solar power, reduce renewable energy curtailment and limit reliance on expensive thermal generation.
+
+The initiative comes amid growing electricity demand and solar capacity additions exceeding projections in the existing Long-Term Generation Expansion Plan, with the NSO arguing that energy storage is now critical to maintaining grid stability while advancing towards the Government’s target of generating 70% of electricity from renewable sources by 2030.
+
+In a statement issued the NSO said the country’s installed solar power capacity had exceeded 3,100 MW, with the 2026 solar capacity target under the approved generation expansion plan having been achieved a year ahead of schedule. However, the rapid expansion of intermittent renewable energy has increased the need for storage capacity and operational flexibility to balance daytime generation with electricity demand, particularly during night-time peak periods.
+
+The NSO has consequently prepared an interim generation expansion report covering 2027–2029, pending completion of the Long-Term Power Development Plan for 2027–2046. The interim report, prepared in response to stronger-than-anticipated electricity demand growth and faster solar capacity additions, proposes adding 1,392 MW of solar capacity and 1,080 MW of battery storage over the three-year period.
+
+The report has undergone stakeholder consultation and review by the Public Utilities Commission of Sri Lanka (PUCSL) and is currently awaiting Cabinet consideration.
+
+As part of efforts to accelerate storage development ahead of the plan’s approval, the NSO has finalised two procurement processes covering a combined 400 MW of battery storage capacity. These comprise a 250 MW BESS tender to complement the already contracted 160 MW capacity and a separate 150 MW procurement from existing ground-mounted solar projects exceeding 1 MW. Both tenders are awaiting Cabinet approval for the issuance of Letters of Award to successful bidders.
+
+Separately, the NSO, in collaboration with the National Transmission Network Service Provider, has tendered a 100 MW battery storage project with frequency-control capability, scheduled for completion in 2028.
+
+The system operator has also requested PUCSL to introduce a feed-in tariff for rooftop solar photovoltaic systems exceeding 250 kW, targeting procurement of up to 200 MW by March 2027. These systems are eligible for bonded warehouse facilities.
+
+The broader strategy also seeks to encourage smaller rooftop solar consumers to invest in battery storage rather than exporting surplus daytime electricity to the grid. The NSO has recommended revised metering and billing arrangements to encourage daytime electricity consumption and discourage consumption during night-time peak periods.
+
+Proposed Net Plus One and Zero Export schemes are intended to encourage rooftop solar users to store excess daytime generation in batteries for their own night-time consumption or export to the grid during peak periods. This is expected to be supported by the Government’s announced rebate of up to Rs. 250,000 for small-scale battery storage systems of up to 10 kW, alongside an anticipated revision of feed-in tariffs for night-time electricity exports.
+
+According to the NSO, these initiatives are expected to take total additional BESS capacity available during 2027 to around 700 MW, including smaller systems developed under the revised tariff arrangements.
+
+Battery storage is expected to address one of the key operational challenges arising from the rapid expansion of solar power: the need to balance high daytime generation against lower demand and the continued operation of conventional power plants required to maintain grid stability.
+
+The NSO acknowledged that renewable energy curtailment remains necessary under certain operating conditions, particularly on Sundays and public holidays when electricity demand is lower, while solar and mini-hydro generation remain high. Curtailment may also be required when major hydroelectric plants operate at maximum output due to reservoir spilling, while conventional generators essential for system security must maintain minimum operating levels.
+
+It maintained that such curtailment is undertaken only to the extent and for the duration necessary to safeguard the national grid, in accordance with the Grid Code, and should not be interpreted as an attempt to obstruct renewable energy development.
+
+The NSO expects the commissioning of around 700 MW of battery storage by the end of 2027 to substantially reduce, if not eliminate, daytime renewable energy curtailment during low-demand periods. It also anticipates a corresponding reduction in diesel and furnace oil consumption and greater utilisation of existing renewable energy resources.
+
+On compensation for curtailed renewable energy, the NSO said payments outside the provisions of existing Power Purchase Agreements would require Government approval. It intends to seek a policy directive to address the matter, while acknowledging the importance of maintaining the financial sustainability of the renewable energy sector.
+
+The statement also addressed concerns over possible electricity tariff increases during the forthcoming dry season, saying it was premature to conclude that an adjustment was inevitable.
+
+Electricity tariffs are determined by PUCSL based on the regulatory framework and projected supply costs, with generation costs influenced by demand, hydrological conditions, international fuel prices, plant availability and the commissioning of new generation and storage facilities.
+
+The NSO has recommended that PUCSL consider a 12-month period when determining tariffs to account for seasonal variations in generation costs and reduce the scale of adjustments required during the dry season. It also pointed to the possibility of international fuel prices easing over the next 12 months if tensions in the Middle East are resolved.
+
+Beyond generation and storage procurement, the NSO reiterated its commitment to implementing electricity market reforms under the Sri Lanka Electricity Act No. 36 of 2024, as amended in 2025, including the establishment of a National Electricity Market.
+
+It said a sector-specific procurement manual had been prepared in collaboration with the National Procurement Commission to ensure transparent and competitive procurement of generation, transmission and storage capacity.
+
+The NSO is also working towards implementing provisions allowing distribution licensees to procure generation capacity of up to 10 MW, while it has requested PUCSL to revise the existing tariff methodology to accommodate a multi-buyer structure.
+
+A concept paper outlining the preconditions for introducing open access to transmission and distribution networks, enabling eligible consumers to purchase electricity directly from generators, has also been shared with PUCSL and the Ceylon Chamber of Commerce for feedback.
